@@ -1,13 +1,7 @@
-//
-//  Technical_Test_Farah_TorkhaniUITests.swift
-//  Technical-Test-Farah-TorkhaniUITests
-//
-//  Created by Farah Torkhani on 21/2/2024.
-//
 
 import XCTest
 
-final class Technical_Test_Farah_TorkhaniUITests: XCTestCase {
+final class Technical_Test_UITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.
