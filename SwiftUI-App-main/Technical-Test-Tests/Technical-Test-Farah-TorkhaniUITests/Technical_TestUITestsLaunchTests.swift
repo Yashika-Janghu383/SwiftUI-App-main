@@ -1,13 +1,8 @@
-//
-//  Technical_Test_Farah_TorkhaniUITestsLaunchTests.swift
-//  Technical-Test-Farah-TorkhaniUITests
-//
-//  Created by Farah Torkhani on 21/2/2024.
-//
+
 
 import XCTest
 
-final class Technical_Test_Farah_TorkhaniUITestsLaunchTests: XCTestCase {
+final class Technical_Test_UITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
